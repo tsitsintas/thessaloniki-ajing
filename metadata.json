@@ -1,0 +1,5 @@
+{
+  "name": "Thessaloniki Ajing Forecast",
+  "description": "A specialized weather dashboard for Ajing (horse mackerel) fishing in Thessaloniki, providing real-time scores and spot recommendations.",
+  "requestFramePermissions": []
+}
